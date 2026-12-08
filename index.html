@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Xiong Yuwen — Marketing &amp; Consumer Insight</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;1,400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#fbf9f6; --ink:#1a1917; --muted:#6d6762; --rule:#e2dbd2; --accent:#a03e2c;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  background:var(--paper); color:var(--ink);
+  font-family:Inter,-apple-system,"Helvetica Neue",sans-serif;
+  font-weight:300; line-height:1.68; -webkit-font-smoothing:antialiased;
+}
+.wrap{max-width:840px;margin:0 auto;padding:64px 34px 110px}
+
+.masthead-top{
+  display:flex;justify-content:space-between;align-items:baseline;
+  font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);
+  padding-bottom:16px;border-bottom:1px solid var(--rule);
+}
+.masthead-main{display:flex;justify-content:space-between;align-items:flex-end;gap:40px;margin-top:38px}
+h1{
+  font-family:"Playfair Display",Georgia,serif;font-weight:400;
+  font-size:clamp(48px,8.5vw,84px);line-height:.94;letter-spacing:-.025em;
+}
+.lede{font-size:14.5px;color:var(--muted);max-width:360px;margin-top:24px;line-height:1.7}
+figure{flex:none}
+figure img{
+  display:block;width:126px;height:156px;object-fit:cover;
+  filter:grayscale(1) contrast(1.04);border:1px solid var(--rule);
+}
+.contact{
+  display:flex;flex-wrap:wrap;gap:8px 28px;margin-top:38px;
+  font-size:12px;letter-spacing:.02em;color:var(--muted);
+  padding-top:18px;border-top:1px solid var(--rule);
+}
+.contact a{color:var(--muted);text-decoration:none;border-bottom:1px solid var(--rule);padding-bottom:1px}
+.contact a:hover{color:var(--accent);border-color:var(--accent)}
+
+.section{display:grid;grid-template-columns:118px 1fr;gap:0 34px;padding:40px 0;border-top:1px solid var(--rule)}
+.section:first-of-type{border-top:none}
+.section > h2{
+  font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;
+  font-weight:500;color:var(--muted);padding-top:7px;
+}
+.intro p{font-size:15.5px;max-width:560px}
+.intro p + p{margin-top:14px}
+
+.entry + .entry{margin-top:30px;padding-top:26px;border-top:1px dotted var(--rule)}
+.entry-head{display:flex;justify-content:space-between;align-items:baseline;gap:16px;flex-wrap:wrap}
+.entry h3{font-family:"Playfair Display",Georgia,serif;font-size:19px;font-weight:500;letter-spacing:-.01em}
+.dates{font-size:11.5px;color:var(--muted);letter-spacing:.06em;font-variant-numeric:tabular-nums;white-space:nowrap}
+.role{font-size:12px;letter-spacing:.09em;text-transform:uppercase;color:var(--accent);margin-top:5px;font-weight:500}
+.entry ul{list-style:none;margin-top:13px}
+.entry li{position:relative;padding-left:18px;font-size:14px;color:#3d3a37;margin-bottom:7px}
+.entry li::before{content:"—";position:absolute;left:0;color:var(--rule)}
+.n{font-weight:500;color:var(--ink);font-variant-numeric:tabular-nums}
+.entry li .n{color:var(--accent)}
+
+.sub{font-size:11.5px;letter-spacing:.09em;text-transform:uppercase;color:var(--muted);margin-top:16px}
+
+.skills{display:grid;grid-template-columns:1fr 1fr;gap:0 40px}
+.skill-row{display:flex;justify-content:space-between;gap:16px;padding:9px 0;border-bottom:1px dotted var(--rule);font-size:13.5px}
+.skill-row span:first-child{color:var(--muted);font-size:12px;letter-spacing:.04em}
+.skill-row span:last-child{text-align:right;font-weight:400}
+
+footer{
+  margin-top:56px;padding-top:22px;border-top:1px solid var(--rule);
+  display:flex;justify-content:space-between;font-size:11.5px;color:var(--muted);flex-wrap:wrap;gap:10px;
+}
+
+@media(max-width:720px){
+  .wrap{padding:44px 22px 80px}
+  .masthead-main{flex-direction:column-reverse;align-items:flex-start;gap:26px}
+  figure img{width:104px;height:128px}
+  .section{grid-template-columns:1fr;gap:16px;padding:30px 0}
+  .section > h2{padding-top:0}
+  .skills{grid-template-columns:1fr}
+}
+@media print{
+  body{background:#fff}
+  .wrap{max-width:none;padding:0}
+  .section{break-inside:avoid}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <div class="masthead-top">
+      <span>Curriculum vitae</span>
+      <span>Hong Kong, China</span>
+    </div>
+    <div class="masthead-main">
+      <div>
+        <h1>Xiong<br>Yuwen</h1>
+        <p class="lede">Master's student in marketing at HKU, trained in political science, working where consumer data meets brand strategy.</p>
+      </div>
+      <figure><img src="photo.jpg" alt="Portrait of Xiong Yuwen"></figure>
+    </div>
+    <div class="contact">
+      <span>+852 6950 7790</span>
+      <a href="mailto:m13918417936@163.com">m13918417936@163.com</a>
+      <span>Shanghai → Hong Kong</span>
+      <span>Available part-time from Sep 2026</span>
+    </div>
+  </header>
+
+  <section class="section intro">
+    <h2>Profile</h2>
+    <div>
+      <p>I read markets the way I was trained to read institutions: look at the structure first, then the incentives, then the story people tell about themselves. Five internships across market research, consulting, banking and consumer campaigns taught me to hold all three at once.</p>
+      <p>My work tends to end in numbers — a 40% shorter proofreading cycle, a 5.3% lift in corporate deposits, 500,000+ daily impressions — but it starts in interview notes, store visits and spreadsheets nobody wants to clean.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2>Education</h2>
+    <div>
+      <article class="entry">
+        <div class="entry-head">
+          <h3>The University of Hong Kong</h3>
+          <span class="dates">Sep 2026 — Nov 2027</span>
+        </div>
+        <p class="role">MSc Marketing · Faculty of Business and Economics</p>
+        <ul>
+          <li>Expected graduation November 2027; available part-time from September 2026.</li>
+        </ul>
+      </article>
+      <article class="entry">
+        <div class="entry-head">
+          <h3>Tongji University</h3>
+          <span class="dates">Sep 2022 — Jun 2026</span>
+        </div>
+        <p class="role">BSc Political Science &amp; Public Administration · International Politics</p>
+        <ul>
+          <li>GPA <span class="n">88.8</span> / 100, School of Political Science and International Relations.</li>
+          <li>Coursework in global governance, comparative politics, statistics and research design.</li>
+        </ul>
+      </article>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2>Experience</h2>
+    <div>
+      <article class="entry">
+        <div class="entry-head">
+          <h3>NIQ-GfK Market Consulting</h3>
+          <span class="dates">Jan 2026 — Jun 2026</span>
+        </div>
+        <p class="role">Market Research Intern · Shanghai</p>
+        <ul>
+          <li>Analysed data from <span class="n">100,000+</span> retail terminals and consumer behaviour panels to map eyewear market trends, demand and competitive dynamics; delivered quarterly growth insights used by ZEISS to adjust market strategy.</li>
+          <li>Built a terminology glossary and a standardised proofreading workflow; translated and proofread two quarterly reports through three review rounds, cutting review time per report by <span class="n">40%</span> with zero terminology or data-presentation errors.</li>
+          <li>Joined quarterly interviews with industry experts, distributors and competitors; consolidated <span class="n">40+</span> sets of notes and cleaned <span class="n">300+</span> data entries into a structured Excel database, improving retrieval speed for later analysis by <span class="n">80%</span>.</li>
+          <li>Supported three cross-industry projects for sports and smart-home clients, absorbing <span class="n">10+</span> urgent ad hoc data requests and standardising Excel delivery templates across teams.</li>
+        </ul>
+      </article>
+
+      <article class="entry">
+        <div class="entry-head">
+          <h3>PwC Zhong Tian</h3>
+          <span class="dates">Jul 2025 — Aug 2025</span>
+        </div>
+        <p class="role">Consulting Intern · Shanghai</p>
+        <ul>
+          <li>Contributed to a revenue recognition and financial control project for Xiangdao Chuxing, cleaning large volumes of daily transaction data to locate control gaps and misstatement risk across business lines.</li>
+          <li>Interviewed finance, business and IT staff to map accounting rules and data flows, isolating the processes most in need of redesign.</li>
+          <li>Helped draft standardised revenue recognition rules and built models quantifying gains in month-end closing efficiency and revenue accuracy.</li>
+          <li>Prepared pilot rollout materials and KPI tracking templates so the changes could be monitored after implementation.</li>
+        </ul>
+      </article>
+
+      <article class="entry">
+        <div class="entry-head">
+          <h3>Industrial and Commercial Bank of China</h3>
+          <span class="dates">May 2025 — Jun 2025</span>
+        </div>
+        <p class="role">Marketing Intern · Yangpu Branch</p>
+        <ul>
+          <li>Segmented <span class="n">100+</span> corporate clients in Excel to surface high-potential accounts in manufacturing and retail.</li>
+          <li>Supported tailored digital banking proposals that led to <span class="n">8</span> successful upgrades and a <span class="n">5.3%</span> rise in corporate deposits.</li>
+          <li>Extracted peer bank offerings with Python and wrote a monthly competitor brief; three localisation strategies were adopted by the team.</li>
+          <li>Wrote and edited ten financial literacy articles, lifting average readership <span class="n">15%</span> with one post passing <span class="n">2,800</span> reads.</li>
+          <li>Processed <span class="n">3,000+</span> customer tags in Excel and Tableau to sharpen targeting, and documented <span class="n">70+</span> service inquiries into a standard FAQ.</li>
+        </ul>
+      </article>
+
+      <article class="entry">
+        <div class="entry-head">
+          <h3>Shanghai Hague Bay Trading</h3>
+          <span class="dates">Mar 2025 — May 2025</span>
+        </div>
+        <p class="role">Marketing Intern · Shanghai</p>
+        <ul>
+          <li>Designed the benefit structure of a Freshippo co-branded membership card, reaching an <span class="n">85%</span> claim rate and <span class="n">92%</span> redemption rate.</li>
+          <li>Coordinated in-app placement across the homepage banner and waterfall feed, reaching <span class="n">500,000+</span> daily users and rolling out to <span class="n">50</span> cities and <span class="n">420</span> stores.</li>
+          <li>Ran a “Quality Lifestyle First” community topic that drew <span class="n">1,200+</span> creator submissions and lifted daily interaction <span class="n">15%</span>.</li>
+          <li>Managed campaign logistics for Bank of Beijing's family programme: <span class="n">800+</span> submissions and <span class="n">2,000+</span> new family users acquired.</li>
+          <li>Supported CCB Life mobile banking marketing — exposure tracking, <span class="n">30+</span> membership bundle launches with video platforms, and consolidation of <span class="n">200+</span> user feedback entries into product selection logic.</li>
+        </ul>
+      </article>
+
+      <article class="entry">
+        <div class="entry-head">
+          <h3>Aomijia Measurement Technology</h3>
+          <span class="dates">Jul 2023 — Sep 2023</span>
+        </div>
+        <p class="role">Finance Intern · Shanghai</p>
+        <ul>
+          <li>Categorised <span class="n">80+</span> sets of customs duty and cross-border payment records by transaction type, improving period-end closing efficiency by roughly <span class="n">20%</span>.</li>
+          <li>Completed <span class="n">300+</span> accounts receivable reconciliations in Syteline ERP against daily bank records.</li>
+          <li>Rebuilt shipping and discount data into visual invoice tables, reducing review time and holding the error rate at <span class="n">1%</span>.</li>
+          <li>Reviewed <span class="n">120+</span> reimbursement claims, optimised the template, and built a supplier–invoice tracking sheet for system integration.</li>
+        </ul>
+      </article>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2>Research</h2>
+    <div>
+      <article class="entry">
+        <div class="entry-head">
+          <h3>The Role of INGOs in Shanghai's Internationalisation</h3>
+          <span class="dates">Dec 2023 — Mar 2025</span>
+        </div>
+        <p class="role">Deputy Project Lead · Municipal Research Project</p>
+        <ul>
+          <li>Investigated how international NGOs shape Shanghai's global positioning, with a dual focus on policy advocacy and organisational operations.</li>
+          <li>Designed a public questionnaire on awareness, participation, trust and perceived function; collected <span class="n">2,000+</span> valid responses and ran layered statistical and visual analysis.</li>
+          <li>Led in-depth interviews with NGO communications teams and proposed improvements in narrative localisation and digital channel engagement.</li>
+        </ul>
+      </article>
+
+      <article class="entry">
+        <div class="entry-head">
+          <h3>The Russia–Ukraine Conflict and Arctic Geopolitics</h3>
+          <span class="dates">Sep 2024 — Jan 2025</span>
+        </div>
+        <p class="role">Author · Course Paper</p>
+        <ul>
+          <li>Assessed how geopolitical tension reshapes regional competitiveness through Arctic strategy, trade routes and international coordination.</li>
+          <li>Compared Arctic Council reports, maritime traffic records, deployment data and energy project shifts to identify macro-level behavioural patterns.</li>
+        </ul>
+      </article>
+
+      <article class="entry">
+        <div class="entry-head">
+          <h3>Shifting Core–Periphery Structures in a Slowing Global Economy</h3>
+          <span class="dates">Feb 2024 — Apr 2024</span>
+        </div>
+        <p class="role">Author · Course Paper</p>
+        <ul>
+          <li>Analysed regional shifts in industry composition and employment using World Bank and ECLAC data, with visual models tracking the rise of services and reallocation of high-tech manufacturing.</li>
+          <li>Tested the continued relevance of core–periphery theory and outlined implications for market entry, localisation and value chain design.</li>
+        </ul>
+      </article>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2>Skills</h2>
+    <div class="skills">
+      <div>
+        <div class="skill-row"><span>Languages</span><span>Mandarin (native), English (professional)</span></div>
+        <div class="skill-row"><span>Tests</span><span>IELTS 8.0 · GRE 336</span></div>
+        <div class="skill-row"><span>Analysis</span><span>Python, SPSS, Stata, Excel</span></div>
+      </div>
+      <div>
+        <div class="skill-row"><span>Visualisation</span><span>Tableau, Excel dashboards</span></div>
+        <div class="skill-row"><span>Programming</span><span>Visual Basic, C++</span></div>
+        <div class="skill-row"><span>Methods</span><span>Survey design, expert interviews, desk research</span></div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <span>Xiong Yuwen · Hong Kong, China</span>
+    <span>Last updated December 2026</span>
+  </footer>
+
+</div>
+</body>
+</html>
